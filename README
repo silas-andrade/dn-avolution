@@ -10,6 +10,8 @@ Criador educativo de personagens baseado em pares de bases nitrogenadas.
 
 ## Sobre o projeto
 
+![Imagem do jogo](example.png)
+
 O DNAvolution é um jogo criado na engine Godot para mostrar, de forma visual e interativa, como combinações de bases nitrogenadas podem determinar características de um personagem.
 
 Ao iniciar, o jogo gera um personagem aleatório. Em seguida, o jogador pode alterar os pares de DNA e observar a atualização imediata de elementos como cabelo, olhos, pele, boca, roupas e acessórios. Ao final, é possível adicionar um nome e exportar uma ficha para impressão no formato A5.
