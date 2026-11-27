@@ -1,0 +1,165 @@
+[gd_scene format=3 uid="uid://cb4ehvbdym32u"]
+
+[ext_resource type="Script" uid="uid://dmkj8b68n8wcu" path="res://scripts/main_game.gd" id="1_cybgu"]
+[ext_resource type="Texture2D" uid="uid://jlirw6ak4buy" path="res://assets/fundo branco.png" id="1_wjob3"]
+[ext_resource type="Texture2D" uid="uid://dcxbmvfjvesvc" path="res://assets/Tela do Jogo/AdeninaBotão1.png" id="2_nqdth"]
+[ext_resource type="Texture2D" uid="uid://bycuneevw1vk1" path="res://assets/Tela do Jogo/AdeninaBotão3.png" id="3_5cypo"]
+[ext_resource type="Texture2D" uid="uid://cft7jcrpg030u" path="res://assets/Tela do Jogo/Mesa de Controle.png" id="3_cybgu"]
+[ext_resource type="Texture2D" uid="uid://ebyvfuck0gbk" path="res://assets/Tela do Jogo/AdeninaBotão2.png" id="4_o6v7o"]
+[ext_resource type="Texture2D" uid="uid://ctqd6xm3enn22" path="res://assets/Tela do Jogo/Titulo.png" id="4_wdxbp"]
+[ext_resource type="Texture2D" uid="uid://cmuq5pu7fkgi6" path="res://assets/Tela do Jogo/Cabos.png" id="5_on6n6"]
+[ext_resource type="Texture2D" uid="uid://bbkn2oggviv3t" path="res://assets/Tela do Jogo/CitosinaBotão1.png" id="5_wjob3"]
+[ext_resource type="Texture2D" uid="uid://cnagljpr44qgq" path="res://assets/Tela do Jogo/CitosinaBotão3.png" id="6_8xp80"]
+[ext_resource type="Texture2D" uid="uid://b16s4w5s5doh7" path="res://assets/Tela do Jogo/PainelPersonagem.png" id="6_x3ega"]
+[ext_resource type="Texture2D" uid="uid://w31mrh0cqqow" path="res://assets/Tela do Jogo/PainelPersonagemBorda.png" id="7_307no"]
+[ext_resource type="Texture2D" uid="uid://bychv1ru7murn" path="res://assets/Tela do Jogo/CaixaDeTextoNome.png" id="7_dcudo"]
+[ext_resource type="Texture2D" uid="uid://1rqxxku76bd6" path="res://assets/Tela do Jogo/CitosinaBotão2.png" id="7_sp04v"]
+[ext_resource type="Texture2D" uid="uid://cxem4gar1g4h2" path="res://assets/Tela do Jogo/Botão Voltar.png" id="8_307no"]
+[ext_resource type="Texture2D" uid="uid://bvntya138atrp" path="res://assets/Tela do Jogo/GuaninaBotão1.png" id="8_ihbck"]
+[ext_resource type="FontFile" uid="uid://ckhjgeh8kspur" path="res://assets/ui/ARCADE_I.TTF" id="8_on6n6"]
+[ext_resource type="Texture2D" uid="uid://cqo7d3knqpjq4" path="res://assets/Tela do Jogo/BotãoExportar1.png" id="9_rr87q"]
+[ext_resource type="Texture2D" uid="uid://dvfwuw0q8kse5" path="res://assets/Tela do Jogo/GuaninaBotão3.png" id="9_vnsdt"]
+[ext_resource type="Texture2D" uid="uid://ddve8pt34js6j" path="res://assets/Tela do Jogo/BotãoExportar3.png" id="10_dp0eu"]
+[ext_resource type="Texture2D" uid="uid://bb2w8ljq18vwu" path="res://assets/Tela do Jogo/GuaninaBotão2.png" id="10_ikqpi"]
+[ext_resource type="Texture2D" uid="uid://tlaavd82f3ah" path="res://assets/Tela do Jogo/TiminaBotão1.png" id="11_5luka"]
+[ext_resource type="Texture2D" uid="uid://dlrow2i5ln6q0" path="res://assets/Tela do Jogo/BotãoExportar2.png" id="11_urnot"]
+[ext_resource type="Texture2D" uid="uid://cuovr1h7hffnm" path="res://assets/Tela do Jogo/TiminaBotão3.png" id="12_yu8cv"]
+[ext_resource type="Texture2D" uid="uid://3k53lj0ns13e" path="res://assets/Tela do Jogo/TiminaBotão2.png" id="13_ibnub"]
+[ext_resource type="PackedScene" uid="uid://dlwr7nqlciq6s" path="res://scenes/painel_dna1.tscn" id="24_wdxbp"]
+[ext_resource type="PackedScene" uid="uid://56nbd4qec305" path="res://scenes/painel_dna2.tscn" id="25_on6n6"]
+[ext_resource type="PackedScene" uid="uid://coqypuesr1n5j" path="res://scenes/personagem.tscn" id="25_x3ega"]
+
+[node name="MainGame" type="Node2D" unique_id=1399406673]
+script = ExtResource("1_cybgu")
+
+[node name="FundoBranco" type="Sprite2D" parent="." unique_id=1018874545]
+position = Vector2(928, 312)
+texture = ExtResource("1_wjob3")
+
+[node name="Imagens" type="Node2D" parent="." unique_id=2067990935]
+
+[node name="MesaDeControle" type="Sprite2D" parent="Imagens" unique_id=2069765050]
+position = Vector2(400, 616)
+texture = ExtResource("3_cybgu")
+
+[node name="Titulo" type="Sprite2D" parent="Imagens" unique_id=319287942]
+position = Vector2(496, 40)
+texture = ExtResource("4_wdxbp")
+
+[node name="Cabos" type="Sprite2D" parent="Imagens" unique_id=1815489989]
+position = Vector2(984, 440)
+texture = ExtResource("5_on6n6")
+
+[node name="PainelPersonagem" type="Sprite2D" parent="Imagens" unique_id=743133554]
+position = Vector2(1112, 312)
+texture = ExtResource("6_x3ega")
+
+[node name="Control Buttons" type="Control" parent="." unique_id=13409622]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BotãoVoltar" type="TextureButton" parent="Control Buttons" unique_id=57347689]
+layout_mode = 0
+offset_left = 56.0
+offset_top = 16.0
+offset_right = 108.0
+offset_bottom = 68.0
+texture_normal = ExtResource("8_307no")
+
+[node name="BotãoExportar" type="TextureButton" parent="Control Buttons" unique_id=1465917771]
+layout_mode = 0
+offset_left = 880.0
+offset_top = 588.0
+offset_right = 1330.0
+offset_bottom = 676.0
+texture_normal = ExtResource("9_rr87q")
+texture_pressed = ExtResource("10_dp0eu")
+texture_hover = ExtResource("11_urnot")
+
+[node name="BotõesDNA" type="Control" parent="." unique_id=259059688]
+layout_mode = 3
+anchors_preset = 0
+offset_bottom = 16.0
+
+[node name="A" type="TextureButton" parent="BotõesDNA" unique_id=843291807]
+layout_mode = 0
+offset_left = 152.0
+offset_top = 576.0
+offset_right = 252.0
+offset_bottom = 676.0
+texture_normal = ExtResource("2_nqdth")
+texture_pressed = ExtResource("3_5cypo")
+texture_hover = ExtResource("4_o6v7o")
+
+[node name="C" type="TextureButton" parent="BotõesDNA" unique_id=1470943378]
+layout_mode = 0
+offset_left = 456.0
+offset_top = 576.0
+offset_right = 556.0
+offset_bottom = 676.0
+texture_normal = ExtResource("5_wjob3")
+texture_pressed = ExtResource("6_8xp80")
+texture_hover = ExtResource("7_sp04v")
+
+[node name="G" type="TextureButton" parent="BotõesDNA" unique_id=257836475]
+layout_mode = 0
+offset_left = 608.0
+offset_top = 576.0
+offset_right = 708.0
+offset_bottom = 676.0
+texture_normal = ExtResource("8_ihbck")
+texture_pressed = ExtResource("9_vnsdt")
+texture_hover = ExtResource("10_ikqpi")
+
+[node name="T" type="TextureButton" parent="BotõesDNA" unique_id=701739374]
+layout_mode = 0
+offset_left = 304.0
+offset_top = 576.0
+offset_right = 404.0
+offset_bottom = 676.0
+texture_normal = ExtResource("11_5luka")
+texture_pressed = ExtResource("12_yu8cv")
+texture_hover = ExtResource("13_ibnub")
+
+[node name="PaineisDNA" type="Node2D" parent="." unique_id=2120454851]
+
+[node name="Personagem" parent="PaineisDNA" unique_id=1722355248 instance=ExtResource("25_x3ega")]
+position = Vector2(1115, 439)
+
+[node name="PainelDNA1" parent="PaineisDNA" unique_id=715924809 instance=ExtResource("24_wdxbp")]
+position = Vector2(456, 315)
+
+[node name="PainelDNA2" parent="PaineisDNA" unique_id=1612943020 instance=ExtResource("25_on6n6")]
+position = Vector2(456, 315)
+
+[node name="Imagens2" type="Node2D" parent="." unique_id=681520648]
+
+[node name="PainelPersonagemBorda" type="Sprite2D" parent="Imagens2" unique_id=1391735634]
+position = Vector2(1112, 312)
+texture = ExtResource("7_307no")
+
+[node name="CaixadeTexto" type="Node2D" parent="Imagens2" unique_id=1231400269]
+
+[node name="CaixaDeTextoNome" type="Sprite2D" parent="Imagens2/CaixadeTexto" unique_id=165942161]
+visible = false
+position = Vector2(1115, 104)
+texture = ExtResource("7_dcudo")
+
+[node name="TextEdit" type="LineEdit" parent="Imagens2/CaixadeTexto" unique_id=483832592]
+offset_left = 927.0
+offset_top = 74.0
+offset_right = 1304.0
+offset_bottom = 127.0
+theme_override_fonts/font = ExtResource("8_on6n6")
+theme_override_font_sizes/font_size = 33
+placeholder_text = "Nome:"
+language = "pt_BR"
+
+[connection signal="pressed" from="Control Buttons/BotãoVoltar" to="." method="_on_botão_voltar_pressed"]
+[connection signal="pressed" from="Control Buttons/BotãoExportar" to="." method="_on_botão_exportar_pressed"]
+[connection signal="pressed" from="BotõesDNA/A" to="." method="_on_a_pressed"]
+[connection signal="pressed" from="BotõesDNA/C" to="." method="_on_c_pressed"]
+[connection signal="pressed" from="BotõesDNA/G" to="." method="_on_g_pressed"]
+[connection signal="pressed" from="BotõesDNA/T" to="." method="_on_t_pressed"]

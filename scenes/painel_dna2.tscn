@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://56nbd4qec305"]
+
+[ext_resource type="Texture2D" uid="uid://dte66mbsfdvsd" path="res://assets/Tela do Jogo/Painel DNA/Painel 2/PainelBackground.png" id="1_r3r5s"]
+[ext_resource type="Texture2D" uid="uid://dv3w45nmwkwhi" path="res://assets/Tela do Jogo/Painel DNA/Painel 2/FitaDNA2.png" id="2_y1rqs"]
+[ext_resource type="Texture2D" uid="uid://50yphcfcd0dp" path="res://assets/Tela do Jogo/Painel DNA/Painel 2/CaboSeletorCorDeCabelo.png" id="3_vgyto"]
+[ext_resource type="Texture2D" uid="uid://dj823oicwdqqv" path="res://assets/Tela do Jogo/Painel DNA/Painel 2/bolinha2.png" id="4_xh40f"]
+[ext_resource type="Texture2D" uid="uid://7kfyi1exmdyv" path="res://assets/Tela do Jogo/Painel DNA/Painel 2/CaboSeletorTomDePele.png" id="5_og6gb"]
+[ext_resource type="Texture2D" uid="uid://b37pokjpk4kov" path="res://assets/Tela do Jogo/Painel DNA/Painel 2/CaboSeletorTipoDeCorpo.png" id="6_wwblh"]
+[ext_resource type="Texture2D" uid="uid://dft4mtfx8nyar" path="res://assets/Tela do Jogo/Painel DNA/Painel 2/CaboSeletorTipoDeOlho.png" id="7_dl5kw"]
+[ext_resource type="Texture2D" uid="uid://uv7u36n5s38x" path="res://assets/Tela do Jogo/Painel DNA/Painel 2/Botão.png" id="8_xxxas"]
+[ext_resource type="PackedScene" uid="uid://co36xdjgekjg" path="res://scenes/caixa_seletora.tscn" id="9_nsxuu"]
+[ext_resource type="Script" uid="uid://5qgrjttlnxh1" path="res://scripts/PainelDNA2/cor_cabelo.gd" id="9_y1rqs"]
+[ext_resource type="Script" uid="uid://djxuv1ktrrhjv" path="res://scripts/PainelDNA2/tom_pele.gd" id="11_vgyto"]
+[ext_resource type="Script" uid="uid://dte6ul65bjs8a" path="res://scripts/PainelDNA2/tipo_olho.gd" id="12_xh40f"]
+[ext_resource type="Script" uid="uid://wltcka3jkqqa" path="res://scripts/PainelDNA2/tipo_corpo.gd" id="13_og6gb"]
+
+[sub_resource type="GDScript" id="GDScript_r3r5s"]
+script/source = "extends Node2D
+
+
+func _on_botao_voltar_pagina_pressed() -> void:
+	Global.pagina_atual -= 1
+"
+
+[node name="PainelDNA2" type="Node2D" unique_id=1612943020]
+script = SubResource("GDScript_r3r5s")
+
+[node name="Imagens" type="Node2D" parent="." unique_id=1921621788]
+
+[node name="PainelBackground" type="Sprite2D" parent="Imagens" unique_id=1494039304]
+texture = ExtResource("1_r3r5s")
+
+[node name="FitaDna2" type="Sprite2D" parent="Imagens" unique_id=397774511]
+texture = ExtResource("2_y1rqs")
+
+[node name="CaboSeletorCorDeCabelo" type="Sprite2D" parent="Imagens" unique_id=111670007]
+position = Vector2(-165, 137)
+texture = ExtResource("3_vgyto")
+
+[node name="Bolinha5" type="Sprite2D" parent="Imagens" unique_id=1176233918]
+position = Vector2(-22, 191)
+texture = ExtResource("4_xh40f")
+
+[node name="CaboSeletorTomDePele" type="Sprite2D" parent="Imagens" unique_id=2135051090]
+position = Vector2(-104, -113)
+texture = ExtResource("5_og6gb")
+
+[node name="Bolinha2" type="Sprite2D" parent="Imagens" unique_id=349524322]
+position = Vector2(-17, -64)
+texture = ExtResource("4_xh40f")
+
+[node name="CaboSeletorTipoDeCorpo" type="Sprite2D" parent="Imagens" unique_id=380676214]
+position = Vector2(137, 60)
+texture = ExtResource("6_wwblh")
+
+[node name="Bolinha3" type="Sprite2D" parent="Imagens" unique_id=1412878286]
+position = Vector2(37, 21)
+texture = ExtResource("4_xh40f")
+
+[node name="CaboSeletorTipoDeOlho" type="Sprite2D" parent="Imagens" unique_id=876974151]
+position = Vector2(141, -99)
+texture = ExtResource("7_dl5kw")
+
+[node name="Bolinha4" type="Sprite2D" parent="Imagens" unique_id=1477179667]
+position = Vector2(35, -48)
+texture = ExtResource("4_xh40f")
+
+[node name="BotaoVoltarPagina" type="TextureButton" parent="." unique_id=1655959275]
+offset_left = -315.0
+offset_top = 26.0
+offset_right = -263.0
+offset_bottom = 78.0
+rotation = 3.1415927
+texture_normal = ExtResource("8_xxxas")
+
+[node name="Seletores" type="Node2D" parent="." unique_id=1991537938]
+
+[node name="cor_cabelo" type="Node2D" parent="Seletores" unique_id=1672022154]
+script = ExtResource("9_y1rqs")
+
+[node name="1" parent="Seletores/cor_cabelo" unique_id=819728368 instance=ExtResource("9_nsxuu")]
+position = Vector2(-310, 53)
+
+[node name="2" parent="Seletores/cor_cabelo" unique_id=1252994333 instance=ExtResource("9_nsxuu")]
+position = Vector2(-217, 53)
+
+[node name="3" parent="Seletores/cor_cabelo" unique_id=475885643 instance=ExtResource("9_nsxuu")]
+position = Vector2(-310, 136)
+
+[node name="4" parent="Seletores/cor_cabelo" unique_id=46574120 instance=ExtResource("9_nsxuu")]
+position = Vector2(-217, 136)
+
+[node name="tom_pele" type="Node2D" parent="Seletores" unique_id=257852057]
+position = Vector2(64, -233)
+script = ExtResource("11_vgyto")
+
+[node name="1" parent="Seletores/tom_pele" unique_id=691001067 instance=ExtResource("9_nsxuu")]
+position = Vector2(-310, 40)
+
+[node name="2" parent="Seletores/tom_pele" unique_id=970393206 instance=ExtResource("9_nsxuu")]
+position = Vector2(-217, 40)
+
+[node name="3" parent="Seletores/tom_pele" unique_id=533966621 instance=ExtResource("9_nsxuu")]
+position = Vector2(-310, 136)
+
+[node name="4" parent="Seletores/tom_pele" unique_id=1632567347 instance=ExtResource("9_nsxuu")]
+position = Vector2(-217, 136)
+
+[node name="tipo_olho" type="Node2D" parent="Seletores" unique_id=1926496808]
+position = Vector2(490, -162)
+script = ExtResource("12_xh40f")
+
+[node name="1" parent="Seletores/tipo_olho" unique_id=552307812 instance=ExtResource("9_nsxuu")]
+position = Vector2(-352, -22)
+
+[node name="2" parent="Seletores/tipo_olho" unique_id=994722861 instance=ExtResource("9_nsxuu")]
+position = Vector2(-267, -22)
+
+[node name="3" parent="Seletores/tipo_olho" unique_id=1962536060 instance=ExtResource("9_nsxuu")]
+position = Vector2(-352, 83)
+
+[node name="4" parent="Seletores/tipo_olho" unique_id=141024741 instance=ExtResource("9_nsxuu")]
+position = Vector2(-267, 83)
+
+[node name="tipo_corpo" type="Node2D" parent="Seletores" unique_id=606863633]
+position = Vector2(490, -162)
+script = ExtResource("13_og6gb")
+
+[node name="1" parent="Seletores/tipo_corpo" unique_id=2009554573 instance=ExtResource("9_nsxuu")]
+position = Vector2(-393, 232)
+
+[node name="2" parent="Seletores/tipo_corpo" unique_id=59583354 instance=ExtResource("9_nsxuu")]
+position = Vector2(-292, 232)
+
+[connection signal="pressed" from="BotaoVoltarPagina" to="." method="_on_botao_voltar_pagina_pressed"]

@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://1agj1g3uk2pp"]
+
+[ext_resource type="Script" uid="uid://drq1u4yy5qkxp" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="Texture2D" uid="uid://culvsiwvcqbiw" path="res://assets/mainmenu.png" id="2_wu84c"]
+[ext_resource type="Texture2D" uid="uid://dk5y5crjrpv3k" path="res://assets/botãoComeçar.png" id="3_bqqt6"]
+[ext_resource type="Texture2D" uid="uid://0viaqs5bo2gl" path="res://assets/botãoComeçarPressionado.png" id="4_wu84c"]
+
+[node name="MainMenu" type="Node2D" unique_id=1347072061]
+script = ExtResource("1_l6cm7")
+
+[node name="Mainmenu" type="Sprite2D" parent="." unique_id=344614882]
+position = Vector2(576, 328)
+texture = ExtResource("2_wu84c")
+
+[node name="button_manager" type="Control" parent="." unique_id=1632523012]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Começar" type="TextureButton" parent="button_manager" unique_id=1238505414]
+layout_mode = 0
+offset_left = 424.0
+offset_top = 288.0
+offset_right = 696.0
+offset_bottom = 352.0
+toggle_mode = true
+texture_normal = ExtResource("3_bqqt6")
+texture_pressed = ExtResource("4_wu84c")
+texture_hover = ExtResource("4_wu84c")
+
+[node name="Sair" type="TextureButton" parent="button_manager" unique_id=1638665883]
+layout_mode = 0
+offset_left = 816.0
+offset_top = 408.0
+offset_right = 1096.0
+offset_bottom = 504.0
+
+[connection signal="mouse_entered" from="button_manager/Começar" to="." method="_on_começar_mouse_entered"]
+[connection signal="pressed" from="button_manager/Começar" to="." method="_on_começar_pressed"]
+[connection signal="toggled" from="button_manager/Começar" to="." method="_on_começar_toggled"]
+[connection signal="pressed" from="button_manager/Sair" to="." method="_on_sair_pressed"]

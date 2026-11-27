@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://coqypuesr1n5j"]
+
+[ext_resource type="Script" uid="uid://tnrea64oevtu" path="res://scripts/personagem.gd" id="1_bss74"]
+[ext_resource type="Texture2D" uid="uid://ds7nuoi3gk5wt" path="res://assets/Elementos Personagem/Corpo/Cabeça.png" id="2_bss74"]
+
+[node name="Personagem" type="Node2D" unique_id=1722355248]
+script = ExtResource("1_bss74")
+
+[node name="corpo" type="Sprite2D" parent="." unique_id=1310161797]
+position = Vector2(0, -104)
+scale = Vector2(0.99, 0.99)
+texture = ExtResource("2_bss74")
+
+[node name="cabelo" type="Sprite2D" parent="." unique_id=1552201411]
+position = Vector2(0, -123)
+scale = Vector2(0.98139536, 1.0170068)
+
+[node name="pescoço" type="Sprite2D" parent="." unique_id=1643498765]
+position = Vector2(0, 8)
+
+[node name="roupa" type="Sprite2D" parent="." unique_id=227869449]
+position = Vector2(0, 66)
+
+[node name="olho" type="Sprite2D" parent="." unique_id=279496280]
+position = Vector2(0, -104)
+
+[node name="acessorios" type="Sprite2D" parent="." unique_id=1440536329]
+position = Vector2(0, -109)
+
+[node name="pelos_faciais" type="Sprite2D" parent="." unique_id=1712125668]
+position = Vector2(0, -22)
+
+[node name="boca" type="Sprite2D" parent="." unique_id=374605643]
+position = Vector2(0, -73)
+scale = Vector2(0.99, 0.99)

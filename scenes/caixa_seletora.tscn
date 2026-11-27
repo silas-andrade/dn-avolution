@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://co36xdjgekjg"]
+
+[ext_resource type="Texture2D" uid="uid://cuwi8uujo7swg" path="res://assets/Tela do Jogo/seletores/CaixaSeletora1.png" id="1_7tn8n"]
+[ext_resource type="Script" uid="uid://dib8q376nnpyx" path="res://scripts/caixa_seletora.gd" id="1_j7b1c"]
+[ext_resource type="Texture2D" uid="uid://bsweoohkiwemi" path="res://assets/Tela do Jogo/seletores/CaixaSeletora2.png" id="2_j7b1c"]
+
+[node name="CaixaSeletora" type="Node2D" unique_id=819728368]
+script = ExtResource("1_j7b1c")
+
+[node name="button" type="TextureButton" parent="." unique_id=564321345]
+offset_right = 40.0
+offset_bottom = 40.0
+texture_normal = ExtResource("1_7tn8n")
+texture_pressed = ExtResource("2_j7b1c")
+texture_hover = ExtResource("2_j7b1c")
+
+[node name="DNA" type="Sprite2D" parent="." unique_id=1446539468]
+position = Vector2(30, 30)
+
+[connection signal="pressed" from="button" to="." method="_on_button_pressed"]

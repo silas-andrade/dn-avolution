@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://1agj1g3uk2pp"]
+
+[ext_resource type="Script" uid="uid://drq1u4yy5qkxp" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="Texture2D" uid="uid://jlirw6ak4buy" path="res://assets/fundo branco.png" id="2_flqon"]
+[ext_resource type="Texture2D" uid="uid://b1indyo7jw1n0" path="res://assets/Tela Inicial/Botão Jogar1.png" id="3_1ajci"]
+[ext_resource type="Texture2D" uid="uid://qd7nbkbgi5ps" path="res://assets/Tela Inicial/Botão Jogar3.png" id="4_7b55j"]
+[ext_resource type="Texture2D" uid="uid://dbysekwaxwf7t" path="res://assets/Tela Inicial/Botão Jogar2.png" id="5_5pajh"]
+[ext_resource type="Texture2D" uid="uid://d2033gogmquj8" path="res://assets/Tela Inicial/Criador de Personagem.png" id="7_1ajci"]
+[ext_resource type="Texture2D" uid="uid://bq0iope7f4tho" path="res://assets/Tela Inicial/Patch 1.0.png" id="8_flqon"]
+[ext_resource type="Texture2D" uid="uid://bsop4x5svo3m3" path="res://assets/Tela Inicial/DNA.png" id="11_rcqid"]
+[ext_resource type="Texture2D" uid="uid://gep61w47yjrb" path="res://assets/Tela Inicial/Feito com Godot.png" id="12_1ajci"]
+[ext_resource type="Texture2D" uid="uid://qvm7k22luka1" path="res://assets/Tela Inicial/Feito Por.png" id="12_rcqid"]
+[ext_resource type="Texture2D" uid="uid://bua3jylnh073v" path="res://assets/Tela Inicial/Feira de Ciencias 2026.png" id="13_7b55j"]
+[ext_resource type="PackedScene" uid="uid://dx2fnt4vytogn" path="res://scenes/godot_spin.tscn" id="13_rcqid"]
+
+[node name="MainMenu" type="Node2D" unique_id=1347072061]
+script = ExtResource("1_l6cm7")
+
+[node name="Fundo" type="Node2D" parent="." unique_id=1054385654]
+
+[node name="FundoBranco" type="Sprite2D" parent="Fundo" unique_id=1169690688]
+position = Vector2(906.00006, 468.00003)
+scale = Vector2(1.3411419, 1.4666667)
+texture = ExtResource("2_flqon")
+
+[node name="button_manager" type="Control" parent="." unique_id=1632523012]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 40.0
+offset_top = -56.0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="jogar_button" type="TextureButton" parent="button_manager" unique_id=1662471049]
+layout_mode = 0
+offset_left = 480.0
+offset_top = 472.0
+offset_right = 794.0
+offset_bottom = 567.0
+texture_normal = ExtResource("3_1ajci")
+texture_pressed = ExtResource("4_7b55j")
+texture_hover = ExtResource("5_5pajh")
+
+[node name="Textos" type="Node2D" parent="." unique_id=574425999]
+
+[node name="CriadorDePersonagem" type="Sprite2D" parent="Textos" unique_id=1429559752]
+position = Vector2(680, 288)
+texture = ExtResource("7_1ajci")
+
+[node name="Godot Spin" parent="Textos" unique_id=172856698 instance=ExtResource("13_rcqid")]
+position = Vector2(1264, 650)
+
+[node name="Patch1_0" type="Sprite2D" parent="Textos" unique_id=115399704]
+position = Vector2(88, 696)
+texture = ExtResource("8_flqon")
+
+[node name="Dna" type="Sprite2D" parent="Textos" unique_id=1318076572]
+position = Vector2(672, 168)
+texture = ExtResource("11_rcqid")
+
+[node name="FeitoComGodot" type="Sprite2D" parent="Textos" unique_id=1871224164]
+position = Vector2(1264, 568)
+texture = ExtResource("12_1ajci")
+
+[node name="FeiraDeCiencias2026" type="Sprite2D" parent="Textos" unique_id=1289619645]
+position = Vector2(683, 680)
+texture = ExtResource("13_7b55j")
+
+[node name="FeitoPor" type="Sprite2D" parent="Textos" unique_id=1813790803]
+position = Vector2(192, 64)
+texture = ExtResource("12_rcqid")
+
+[connection signal="mouse_entered" from="button_manager/jogar_button" to="." method="_on_jogar_button_mouse_entered"]
+[connection signal="mouse_exited" from="button_manager/jogar_button" to="." method="_on_jogar_button_mouse_exited"]
+[connection signal="pressed" from="button_manager/jogar_button" to="." method="_on_jogar_button_pressed"]
